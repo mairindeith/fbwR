@@ -4,8 +4,8 @@
 <!-- badges: start -->
 <!-- badges: end -->
 
-This is an R package containing the Fish Benefits Workbook - a forebay-to-tailrace model of fish passing downstream of large dams. 
-The model was originally created as an Excel Workbook by the United States' Army Corps of Engineers in 2014, and was subsequently recreated as an R package in 2022.
+This is an R package containing the Fish Benefits Workbook (FBW) - a forebay-to-tailrace model of fish passing downstream of large dams. 
+The model was originally created as an Excel Workbook by the United States' Army Corps of Engineers in 2014, and was subsequently recreated as an R package by Mairin Deith at the University of British Columbia in 2022.
 
 The package includes functions which, given information about dam hydrology, pool elevation, outflow, and fish behavioural responses to hydrological conditions at the dam, 
 calculates dam passage efficiency and survival.
@@ -14,31 +14,11 @@ calculates dam passage efficiency and survival.
 
 ### Install from a public repository
 
-If the repository is made public, you can install the development version of FBW from GitHub with:
+The repository is public, so the development version of FBW can be installed from GitHub with:
 
 ``` r
 # install.packages("devtools")
-devtools::install_github("mairindeith/fbwR", build_vignettes = TRUE)
-```
-
-
-### Install from a private repository
-
-As of January 2025, this repository is private.
-If you want to install the package from a private repository, you will have to establish your GitHub credentials inside of an R session before installation: 
-
-``` r
-#set config
-usethis::use_git_config(user.name = "YourName", user.email = "your@mail.com")
-
-#Go to github page to generate token
-usethis::create_github_token() 
-
-#paste your PAT into pop-up that follows...
-credentials::set_github_pat()
-
-#now remotes::install_github() will work
-remotes::install_github("mairindeith/fbwR", build_vignettes = TRUE)
+devtools::install_github("ubc-willamette-lcm-team/fbwR", build_vignettes = TRUE)
 ```
 
 ## Vignette
